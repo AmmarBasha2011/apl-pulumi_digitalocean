@@ -1,0 +1,20 @@
+{
+  "name": "pulumi_digitalocean",
+  "package": "pulumi-digitalocean",
+  "version": "1.0.0",
+  "title": "مكتبة pulumi_digitalocean للغة APL",
+  "description": "مكتبة pulumi_digitalocean للغة APL. كلمات عربية للغة APL تلف حزمة pulumi_digitalocean.",
+  "entry": "pulumi_digitalocean_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pulumi-digitalocean"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pulumi_digitalocean"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pulumi_digitalocean"
+}
